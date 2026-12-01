@@ -1,6 +1,13 @@
+# System & Google Drive
 desktop.ini
+Thumbs.db
 .tmp.driveupload/
 .tmp.drivedownload/
-Thumbs.db
+
+# Local working files & folders (not public on GitHub)
 AGENTS.md
+01 Briefs/
+02 Sources/
+03 Archives/
+04 Reports/
 
